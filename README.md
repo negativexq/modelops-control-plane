@@ -2,6 +2,8 @@
 
 # ModelOps Control Plane
 
+**Case study:** [omerfkoc.dev/projects/modelops-control-plane](https://omerfkoc.dev/projects/modelops-control-plane)
+
 **Canary rollouts for ML models, decided by statistics instead of guesswork.**
 
 A new model version earns production traffic one step at a time. Every step is
